@@ -15,3 +15,4 @@ It provides a clear, interactive, and automated view tracking of workforce perfo
 # Design
 Clean layout with consistent color
 Optimized for readability and decision making
+
